@@ -22,7 +22,7 @@ http://localhost:3000/facility/12345  // ❌ API 모킹 실패
 ```
 
 ## 2. 원인 분석
-**MSW와 SSR의 초기화 타이밍 이슈**
+### MSW와 SSR의 초기화 타이밍 이슈
 - Link로 이동: CSR에서 API 호출 → MSW 정상 동작
 - URL 직접 입력: SSR에서 API 호출 → MSW 초기화 전이라 실패
 
@@ -42,12 +42,12 @@ Browser    Server(SSR)    MSW             API
    │           │          │               │
 ```
 
-**주요 이슈**
-1. SSR과 MSW 초기화 순서 불일치
+### 주요 이슈
+**1. SSR과 MSW 초기화 순서 불일치**
 - SSR에서 API 호출이 MSW 초기화보다 먼저 발생
 - 초기화되지 않은 MSW로 인해 API 모킹 실패
 
-2. Service Worker 스코프 제한
+**2. Service Worker 스코프 제한**
 - /public 폴더에 있는 Service Worker가 전체 도메인의 API를 모킹하지 못함
 ```
 📁 프로젝트 구조
@@ -166,7 +166,7 @@ Server  ────────> API          : API 데이터 요청
 - mswReady 상태로 렌더링을 제어하여 안정성 확보
 
 **2) Service Worker 이해**
--기본적으로 자신의 위치 기준으로 제한된 스코프를 가짐
+- 기본적으로 자신의 위치 기준으로 제한된 스코프를 가짐
 - 헤더 설정으로 전체 도메인에서 동작하도록 확장 가능
 
 **3) MSW 설정 최적화**
