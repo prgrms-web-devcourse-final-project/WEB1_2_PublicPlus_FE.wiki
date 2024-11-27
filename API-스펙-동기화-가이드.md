@@ -17,6 +17,8 @@ pnpm add -D @openapitools/openapi-generator-cli
   }
 }
 ```
+- [OpenAPI Generator 실행을 위한 Java 설치 및 환경 변수 설정](https://github.com/prgrms-web-devcourse-final-project/WEB1_2_PublicPlus_FE/wiki/Java-%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95-%EA%B3%BC%EC%A0%95)
+
 ## 2. API 클라이언트 설정
 ```typescript
 // shared/api/client.ts
