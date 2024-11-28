@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment-->
-<h1 data-pm-slice="1 1 []"><code><span>OpenAPI Generator CLI</span></code><span>와 </span><code><span>Swagger GUI</span></code><span>의 차이점 문서화</span></h1>
+<h1 data-pm-slice="1 1 []"><code><span>OpenAPI Generator CLI</span></code><span>와 </span><code><span>Swagger GUI</span></code><span>의 차이점</span></h1>
 
 <h2><span>1. 개요</span></h2>
 <p><code><span>OpenAPI Generator CLI</span></code><span>와 </span><code><span>Swagger GUI</span></code><span>는 모두 OpenAPI 스펙을 기반으로 클라이언트 코드를 생성하는 도구입니다. 두 도구는 동일한 목적을 수행하지만, 사용 방식과 코드 생성의 세부적인 차이가 존재합니다. 이 문서에서는 두 도구의 특징과 차이점을 비교합니다.</span></p>
