@@ -211,8 +211,8 @@ export const facilityHandlers = [
 <br />
 
 ### API 스펙 변경 시 작업 순서
-1. 새로운 Swagger 문서를 받기
-2. `pnpm generate-api` 명령어 실행하여 타입과 API 클라이언트 재생성
+1. SwaggerHub에서 API 스펙 문서 저장 후 git Sync 실행 시, 저장소에 swagger.json 파일 동기화
+2. GitHub actions를 통해 새로운 swagger.json 기반으로 API 코드 자동 재생성
 3. 생성된 코드에 맞춰 서비스 레이어 수정
 4. Query Hook 업데이트
 5. MSW 핸들러 수정
