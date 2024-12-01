@@ -1,5 +1,3 @@
-# OpenAPI Generator 실행을 위한 Java 설치 및 환경 변수 설정
-
 ## 1. Java JDK 설치
 
 1. [Java 다운로드 페이지](https://www.oracle.com/java/technologies/downloads/)에 접속합니다.
