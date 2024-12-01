@@ -26,7 +26,7 @@ pnpm add -D @openapitools/openapi-generator-cli
   }
 }
 ```
-- [OpenAPI Generator 실행을 위한 Java 설치 및 환경 변수 설정](https://github.com/prgrms-web-devcourse-final-project/WEB1_2_PublicPlus_FE/wiki/Java-%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95-%EA%B3%BC%EC%A0%95)
+- [OpenAPI Generator 실행을 위한 Java 설치 및 환경 변수 설정](https://github.com/prgrms-web-devcourse-final-project/WEB1_2_PublicPlus_FE/wiki/OpenAPI-Generator-%EC%8B%A4%ED%96%89%EC%9D%84-%EC%9C%84%ED%95%9C-Java-%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95)
 ### 1.2 주요 기능
 - Swagger 문서로부터 TypeScript 타입과 API 클라이언트를 자동 생성
 - 생성된 코드는 `src/api/generated` 폴더에 저장되며, API 응답 타입과 호출 메서드를 포함
